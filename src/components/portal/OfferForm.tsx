@@ -664,7 +664,7 @@ export function OfferForm({
           <Badge variant="outline">Sparas automatiskt som utkast</Badge>
           <Button
             onClick={() => onSave(values)}
-            disabled={saving || !values.title || !values.description}
+            disabled={saving || !values.title || !values.description || !values.discountValue.trim()}
             icon={saving ? <Loader2 className="h-4 w-4 animate-spin" /> : undefined}
           >
             {saveLabel}
